@@ -1,0 +1,68 @@
+/* Page Styling */
+body {
+  margin: 0;
+  padding: 30px;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f6f9;
+}
+
+/* Table Container */
+table {
+  width: 90%;
+  margin: auto;
+  border-collapse: collapse;
+  background: #ffffff;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* Header */
+thead {
+  background-color: #1976d2;
+  color: white;
+}
+
+thead th {
+  padding: 15px;
+  text-align: left;
+  font-size: 16px;
+  letter-spacing: 0.5px;
+}
+
+/* Table Body */
+tbody td {
+  padding: 14px;
+  border-bottom: 1px solid #e5e5e5;
+  font-size: 15px;
+}
+
+/* Alternate Row Colors */
+tbody tr:nth-child(even) {
+  background-color: #f8f9fa;
+}
+
+/* Hover Effect */
+tbody tr:hover {
+  background-color: #e3f2fd;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Last Row */
+tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  table {
+    width: 100%;
+    font-size: 14px;
+  }
+
+  thead th,
+  tbody td {
+    padding: 10px;
+  }
+}
