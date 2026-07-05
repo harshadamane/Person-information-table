@@ -23,7 +23,12 @@ const fetchUsers = async(url)=> {
   },[]);
 
   return<>
+
+  <center>
+    <h2>List of Persons Information - England</h2>
+    </center>
 <table>
+  
 <thead>
   <tr>
     <th>ID</th>
